@@ -4,55 +4,55 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/build-notification.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/cicd-squabbler.yml':
         - 'metadatastician/standards@60382738566ffbb7d6bf364b12f4f583e12af750'
     '.github/workflows/codeql.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'github/codeql-action@b96794f015dfd88f77b49b1c93e0fa7110f94c63'
     '.github/workflows/deed-validate.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'hyperpolymath/deed-ecosystem@main'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'hyperpolymath/deed-ecosystem@44f9c9fc42901a55e0f489a40eabf4173e550d1d'
     '.github/workflows/dependabot-automerge.yml':
-        - 'dependabot/fetch-metadata@v3.1.0'
+        - 'dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
     '.github/workflows/docker-build.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/dogfood-gate.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'erlef/setup-beam@v1.24.1'
-        - 'hyperpolymath/deed-ecosystem@main'
-        - 'hyperpolymath/k9-ecosystem@main'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124'
+        - 'hyperpolymath/deed-ecosystem@44f9c9fc42901a55e0f489a40eabf4173e550d1d'
+        - 'hyperpolymath/k9-ecosystem@2155aa26a21758f2ba119f61bc7e0e1981c106fb'
     '.github/workflows/dogfood-summary.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/dot-wellknown-enforcement.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/eclexiaiser-validate.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/empty-linter.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/estate-rules.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/governance.yml':
         - 'metadatastician/standards@60382738566ffbb7d6bf364b12f4f583e12af750'
     '.github/workflows/groove-check.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/guix-policy.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/hypatia-scan.yml':
         - 'metadatastician/standards@60382738566ffbb7d6bf364b12f4f583e12af750'
     '.github/workflows/julia-ci.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'julia-actions/cache@v3'
-        - 'julia-actions/setup-julia@v3.0.3'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'julia-actions/cache@e32267b41e0fa7df82a3d53e8c7273620d52c586'
+        - 'julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687'
     '.github/workflows/julia-docs.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'julia-actions/cache@v3'
-        - 'julia-actions/julia-buildpkg@v1'
-        - 'julia-actions/julia-docdeploy@v1'
-        - 'julia-actions/setup-julia@v3.0.3'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'julia-actions/cache@e32267b41e0fa7df82a3d53e8c7273620d52c586'
+        - 'julia-actions/julia-buildpkg@e3eb439fad4f9aba7da2667e7510e4a46ebc46e1'
+        - 'julia-actions/julia-docdeploy@e62cc8fd639797a0c2922a437d5b1b81c4a12787'
+        - 'julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687'
     '.github/workflows/k9-validate.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'hyperpolymath/k9-ecosystem@main'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'hyperpolymath/k9-ecosystem@2155aa26a21758f2ba119f61bc7e0e1981c106fb'
     '.github/workflows/label-triage.yml': []
     '.github/workflows/labels.yml': []
     '.github/workflows/lock-sync-gate.yml': []
@@ -61,28 +61,28 @@ workflows:
     '.github/workflows/mirror.yml':
         - 'metadatastician/standards@60382738566ffbb7d6bf364b12f4f583e12af750'
     '.github/workflows/ossf-best-practices.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/pages.yml':
-        - 'actions/cache@v6.1.0'
-        - 'actions/checkout@v7.0.1'
-        - 'actions/configure-pages@v6.0.0'
-        - 'actions/deploy-pages@v5.0.1'
-        - 'actions/upload-pages-artifact@v5.0.0'
-        - 'haskell-actions/setup@v2.12.1'
+        - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d'
+        - 'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346'
+        - 'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9'
+        - 'haskell-actions/setup@0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
     '.github/workflows/push-email-notify.yml':
-        - 'hyperpolymath/smtp-notify-action@v0.5.1'
+        - 'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413'
     '.github/workflows/quality.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'editorconfig-checker/action-editorconfig-checker@v3.0.0'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'editorconfig-checker/action-editorconfig-checker@51f63319f592f97930c73d9c46184d20bd206393'
     '.github/workflows/release.yml':
-        - 'actions/attest-build-provenance@v4.2.2'
-        - 'actions/checkout@v7.0.1'
-        - 'actions/upload-artifact@v7.0.2'
-        - 'softprops/action-gh-release@v3.0.5'
+        - 'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        - 'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60'
     '.github/workflows/rsr-compliance-canary.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/runtime-policy.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/rust-ci.yml':
         - 'metadatastician/standards@60382738566ffbb7d6bf364b12f4f583e12af750'
     '.github/workflows/scorecard.yml':
@@ -90,23 +90,23 @@ workflows:
     '.github/workflows/secret-scanner.yml':
         - 'metadatastician/standards@60382738566ffbb7d6bf364b12f4f583e12af750'
     '.github/workflows/security-policy.yml':
-        - 'actions/checkout@v7.0.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/sonarqube.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'sonarsource/sonarqube-scan-action@v8.5.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'sonarsource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16'
     '.github/workflows/static-analysis-gate.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'actions/download-artifact@v8.0.2'
-        - 'actions/upload-artifact@v7.0.2'
-        - 'erlef/setup-beam@v1.24.1'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333'
+        - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        - 'erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124'
     '.github/workflows/workflow-linter.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'oven-sh/setup-bun@v2.2.0'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6'
     '.github/workflows/zz-probe.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'julia-actions/setup-julia@v3.0.3'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687'
 dependencies:
-    'actions/attest-build-provenance@v4.2.2':
+    'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8':
         ref: 'v4.2.2'
         commit: 'sha1-4d101475d8b20a2381f78447822ac1eab6504dd8'
         owner_id: 44036562
@@ -123,37 +123,22 @@ dependencies:
         commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
-    'actions/cache@v6.1.0':
-        ref: 'v6.1.0'
-        commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
-        owner_id: 44036562
-        repo_id: 215566462
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/checkout@v7.0.1':
-        ref: 'v7.0.1'
-        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
-        owner_id: 44036562
-        repo_id: 197814629
-    'actions/configure-pages@v6.0.0':
+    'actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d':
         ref: 'v6.0.0'
         commit: 'sha1-45bfe0192ca1faeb007ade9deae92b16b8254a0d'
         owner_id: 44036562
         repo_id: 513659658
-    'actions/deploy-pages@v5.0.1':
+    'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346':
         ref: 'v5.0.1'
         commit: 'sha1-368f82528645a54fb793d4d04e342629a3f51346'
         owner_id: 44036562
         repo_id: 438112499
     'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333':
-        ref: 'v8.0.2'
-        commit: 'sha1-9000827ccba6bdab643e8b6fd33ac0654aef8333'
-        owner_id: 44036562
-        repo_id: 192626254
-    'actions/download-artifact@v8.0.2':
         ref: 'v8.0.2'
         commit: 'sha1-9000827ccba6bdab643e8b6fd33ac0654aef8333'
         owner_id: 44036562
@@ -168,12 +153,7 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'actions/upload-artifact@v7.0.2':
-        ref: 'v7.0.2'
-        commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        owner_id: 44036562
-        repo_id: 192625955
-    'actions/upload-pages-artifact@v5.0.0':
+    'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9':
         ref: 'v5.0.0'
         commit: 'sha1-fc324d3547104276b827a68afc52ff2a11cc49c9'
         owner_id: 44036562
@@ -185,7 +165,7 @@ dependencies:
         commit: 'sha1-22d081ff2d3a40755e97629de92e3bcbfa7cf2ed'
         owner_id: 42048915
         repo_id: 356423100
-    'dependabot/fetch-metadata@v3.1.0':
+    'dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98':
         ref: 'v3.1.0'
         commit: 'sha1-25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
         owner_id: 27347476
@@ -200,17 +180,7 @@ dependencies:
         commit: 'sha1-51f63319f592f97930c73d9c46184d20bd206393'
         owner_id: 26415196
         repo_id: 297874902
-    'editorconfig-checker/action-editorconfig-checker@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-51f63319f592f97930c73d9c46184d20bd206393'
-        owner_id: 26415196
-        repo_id: 297874902
     'erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124':
-        ref: 'v1.24.1'
-        commit: 'sha1-54075bcc5e249e4758d363f27d099f55d843f124'
-        owner_id: 47606891
-        repo_id: 331103973
-    'erlef/setup-beam@v1.24.1':
         ref: 'v1.24.1'
         commit: 'sha1-54075bcc5e249e4758d363f27d099f55d843f124'
         owner_id: 47606891
@@ -225,7 +195,7 @@ dependencies:
         commit: 'sha1-abea47f85e598557f500fa1fd2ab7464fcb39406'
         owner_id: 1006268
         repo_id: 212984112
-    'haskell-actions/setup@v2.12.1':
+    'haskell-actions/setup@0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d':
         ref: 'v2.12.1'
         commit: 'sha1-0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
         owner_id: 75048950
@@ -248,37 +218,37 @@ dependencies:
         uses:
             - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
             - 'hyperpolymath/cicd-suite@0da816c05ae7486671d863e07935f93981c0c2d5'
-    'hyperpolymath/deed-ecosystem@main':
+    'hyperpolymath/deed-ecosystem@44f9c9fc42901a55e0f489a40eabf4173e550d1d':
         ref: 'main'
         commit: 'sha1-44f9c9fc42901a55e0f489a40eabf4173e550d1d'
         owner_id: 6759885
         repo_id: 1275649586
-    'hyperpolymath/k9-ecosystem@main':
+    'hyperpolymath/k9-ecosystem@2155aa26a21758f2ba119f61bc7e0e1981c106fb':
         ref: 'main'
         commit: 'sha1-2155aa26a21758f2ba119f61bc7e0e1981c106fb'
         owner_id: 6759885
         repo_id: 1275650185
-    'hyperpolymath/smtp-notify-action@v0.5.1':
+    'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413':
         ref: 'v0.5.1'
         commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
         owner_id: 6759885
         repo_id: 1352485172
-    'julia-actions/cache@v3':
+    'julia-actions/cache@e32267b41e0fa7df82a3d53e8c7273620d52c586':
         ref: 'v3'
         commit: 'sha1-e32267b41e0fa7df82a3d53e8c7273620d52c586'
         owner_id: 53965732
         repo_id: 441908600
-    'julia-actions/julia-buildpkg@v1':
+    'julia-actions/julia-buildpkg@e3eb439fad4f9aba7da2667e7510e4a46ebc46e1':
         ref: 'v1'
         commit: 'sha1-e3eb439fad4f9aba7da2667e7510e4a46ebc46e1'
         owner_id: 53965732
         repo_id: 210451482
-    'julia-actions/julia-docdeploy@v1':
+    'julia-actions/julia-docdeploy@e62cc8fd639797a0c2922a437d5b1b81c4a12787':
         ref: 'v1'
         commit: 'sha1-e62cc8fd639797a0c2922a437d5b1b81c4a12787'
         owner_id: 53965732
         repo_id: 222156169
-    'julia-actions/setup-julia@v3.0.3':
+    'julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687':
         ref: 'v3.0.3'
         commit: 'sha1-da908477b5db94c10ffce8cfea9f2b3b9d5db687'
         owner_id: 53965732
@@ -315,17 +285,12 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'oven-sh/setup-bun@v2.2.0':
-        ref: 'v2.2.0'
-        commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
-        owner_id: 108928776
-        repo_id: 512644635
-    'softprops/action-gh-release@v3.0.5':
+    'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60':
         ref: 'v3.0.5'
         commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
         owner_id: 2242
         repo_id: 204253808
-    'sonarsource/sonarqube-scan-action@v8.5.1':
+    'sonarsource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16':
         ref: 'v8.5.1'
         commit: 'sha1-70bad232163b09d998ea0707ee80c0ec80798c16'
         owner_id: 545988

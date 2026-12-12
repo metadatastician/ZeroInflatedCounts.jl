@@ -27,8 +27,8 @@ jobs:
     name: Format (JuliaFormatter)
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: julia-actions/setup-julia@v3.0.3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687 # v3.0.3
         with:
           version: "1"
       - name: Check formatting (check mode — never writes in CI)
@@ -70,11 +70,11 @@ jobs:
     name: Static analysis (JET)
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: julia-actions/setup-julia@v3.0.3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687 # v3.0.3
         with:
           version: "1"
-      - uses: julia-actions/cache@v3
+      - uses: julia-actions/cache@e32267b41e0fa7df82a3d53e8c7273620d52c586 # v3
       # RCall is a hard dependency (Project.toml [deps]): the production fits
       # are R pscl fits, so the package cannot load on a runner without R.
       # ubuntu-24.04 ships no R, which is why every job that loads the
@@ -139,11 +139,11 @@ jobs:
         julia: ["1.9", "1"]
         os: [ubuntu-24.04]
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: julia-actions/setup-julia@v3.0.3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687 # v3.0.3
         with:
           version: ${{ matrix.julia }}
-      - uses: julia-actions/cache@v3
+      - uses: julia-actions/cache@e32267b41e0fa7df82a3d53e8c7273620d52c586 # v3
       # RCall is a hard dependency (Project.toml [deps]): the production fits
       # are R pscl fits, so the package cannot load on a runner without R.
       # ubuntu-24.04 ships no R, which is why every job that loads the
