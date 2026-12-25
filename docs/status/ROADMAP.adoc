@@ -7,9 +7,10 @@
 Version 0.1.0. Phase *incubating* and maturity *experimental*, recorded in the
 `status` and `maturity` clauses of `ZeroInflatedCounts.jl_chora.deed`.
 
-Only the method-conditions specification exists
-(`docs/method-conditions/zero-inflation-and-hurdle.adoc`). Nothing is
-implemented, tested against R, or proved yet.
+`hurdle_nb` and `zinb` are implemented as R `pscl` fits and tested against R and
+an independent Julia likelihood oracle. The Agda proofs that the specification
+(`docs/method-conditions/zero-inflation-and-hurdle.adoc`) requires do not exist
+yet, so by its own rule the methods do not yet count as implemented.
 
 == Milestones
 
@@ -18,8 +19,8 @@ implemented, tested against R, or proved yet.
 | Milestone | Done
 
 | Method-conditions specification for hurdle NB and ZINB | yes
-| `hurdle_nb` and `zinb` via R `pscl`, with a Julia likelihood oracle in tests | no
-| Known-answer tests against `pscl`, simulation recovery, negative controls | no
+| `hurdle_nb` and `zinb` via R `pscl`, with a Julia likelihood oracle in tests | yes
+| Known-answer tests against `pscl`, simulation recovery (10 repeats per model, loose coverage floor), negative controls | yes
 | Agda proofs: hurdle separability, truncation normaliser, ZINB zero probability | no
 | Thin adapter PR into MetaManifold-WebUI (route, panel, config keys, dependency pinned by commit) | no
 |===
@@ -28,7 +29,7 @@ implemented, tested against R, or proved yet.
 
 . The owner approves the method-catalogue amendment that admits NB, hurdle NB
   and ZINB for sequencing data.
-. Implement `hurdle_nb` and `zinb` against the conditions document.
+. Write the three Agda proofs the conditions document requires.
 
 == Not planned here
 

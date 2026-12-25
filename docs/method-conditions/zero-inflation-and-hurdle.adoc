@@ -4,8 +4,8 @@
 :toc:
 :toclevels: 2
 
-*Status: not implemented.* This is the specification this package is built against. It is
-published before any model code, so the code can be checked against it. It sets out what each
+*Status: implemented and tested; not proved.* This is the specification this package is built
+against. It was published before any model code, so the code can be checked against it. It sets out what each
 method computes, what it refuses, and what it does not claim.
 
 Two methods are covered: `hurdle_nb` and `zinb`. They were proposed in
@@ -207,7 +207,8 @@ p-value.
 
 == Evidence planned before the methods count as implemented
 
-None of this exists yet. In order:
+The first three exist as tests in `test/cases`; the proofs do not exist yet. The coverage test
+is deliberately loose: 10 repeats per model, and at least 70% coverage for a nominal 95%. In order:
 
 . *Known answers.*
 ** Data simulated from each model with planted coefficients.

@@ -34,7 +34,8 @@ https://semver.org/spec/v2.0.0.html[Semantic Versioning].
   Julia `missing` cannot be interpolated through RCall, so two testsets aborted
   before their remaining assertions ran.
 * `README.adoc` no longer says that nothing is implemented, and has an example
-  that runs.
+  that runs. `CLAUDE.md`, the deed, the roadmap and the method-conditions
+  document are corrected to match.
 * CI: R and `pscl` are installed for the JET and test jobs (RCall is a hard
   dependency); the format check runs; the PR #7 probe workflow and `probe/`
   directory are removed.
