@@ -92,7 +92,7 @@
     :ecosystem "hyperpolymath"
     :position-type "julia-library"
     :purpose "Hurdle and zero-inflated negative binomial models for sequencing count data: R pscl in production, a Julia likelihood oracle in tests, and Agda proofs of the model identities."
-    :not ("An implementation yet: only the method-conditions specification exists (docs/method-conditions/)."
+    :not ("Complete by its own specification yet: hurdle_nb and zinb are implemented and tested, but the Agda proofs it requires do not exist (docs/method-conditions/)."
           "A replacement for the MetaManifold-WebUI NB GLM differential abundance method: that stays the method of record; these are alternative fits shown beside it."
           "An occupancy model: single-visit occupancy is not identifiable; a replicate-only design is planned separately."
           "A Julia reimplementation of pscl for production use: the Julia likelihood is a test oracle only.")

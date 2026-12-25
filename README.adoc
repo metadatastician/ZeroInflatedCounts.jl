@@ -20,15 +20,16 @@ Hurdle and zero-inflated negative binomial models for sequencing count data.
 
 [IMPORTANT]
 ====
-*Status: not implemented.* This repository holds the specification the
-models will be built against, and nothing else yet. The package loads, but
-it exports no functions.
+*Status: pre-release.* `hurdle_nb` and `zinb` are implemented as R `pscl` fits
+and tested against an independent Julia likelihood oracle. The Agda proofs that
+the specification also asks for do not exist yet, so by its own rule the methods
+do not yet count as fully implemented.
 ====
 
 == What this is for
 
 Amplicon count tables contain many zeros. A hurdle or zero-inflated model
-gives those zeros their own sub-model. This package will provide two such
+gives those zeros their own sub-model. This package provides two such
 models for one taxon at a time:
 
 * `hurdle_nb`: a binomial model for whether any reads were seen, and a
@@ -51,7 +52,7 @@ here.
 == The specification
 
 link:docs/method-conditions/zero-inflation-and-hurdle.adoc[docs/method-conditions/zero-inflation-and-hurdle.adoc]
-sets out, before any code exists:
+sets out:
 
 * the model formulas, and how sequencing depth enters each part;
 * the data accepted, and the minimum sizes below which a fit is refused;
@@ -61,14 +62,38 @@ sets out, before any code exists:
 * the evidence required before the methods count as implemented;
 * what is explicitly not claimed.
 
-== Planned design
+== Requirements
+
+R and its `pscl` package must be installed: every production fit runs in R.
+
+== Example
+
+`counts` is samples × taxa. A taxon the model cannot fit is reported as refused,
+with the reason, rather than given a p-value.
+
+[source,julia]
+----
+using ZeroInflatedCounts
+
+# 20 samples: 10 control, then 10 treated
+a = [0, 3, 0, 5, 12, 2, 0, 7, 1, 4, 0, 9, 21, 0, 14, 6, 30, 0, 11, 17]
+b = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 5, 0, 3, 8, 0, 1, 4, 0]
+counts = [a b]
+groups = repeat(["control", "treated"], inner = 10)
+sizes = repeat([0.8, 0.9, 1.0, 1.1, 1.2], outer = 4)
+
+res = hurdle_nb(counts, groups, sizes; taxa = ["a", "b"], ref = "control")
+print(summary_table(res))  # fits "a"; refuses "b": one positive control count
+----
+
+== Design
 
 * *Production fits* call R's `pscl` package through RCall.
 * *A pure-Julia log-likelihood* for each model exists only in the test suite,
   as an independent oracle to check the R results against.
-* *Agda proofs* (`--safe --without-K`) of three model identities: the hurdle
-  likelihood separates into its two parts; the truncation normaliser is
-  positive; the ZINB zero probability lies in [0, 1]. Whether an estimator
+* *Agda proofs, planned and not written* (`--safe --without-K`), of three model
+  identities: the hurdle likelihood separates into its two parts; the
+  truncation normaliser is positive; the ZINB zero probability lies in [0, 1]. Whether an estimator
   recovers the truth is a tested claim, never a proved one.
 
 Occupancy models, also proposed in issue #18, are out of scope here. With one
@@ -81,8 +106,9 @@ sample per unit they are not identifiable without an untestable assumption.
 julia --project=. -e 'using Pkg; Pkg.test()'
 ----
 
-At present this runs `Aqua.test_all` (11 checks) and one placeholder
-behaviour test. No model is tested yet, because none exists.
+This runs `Aqua.test_all` and the behaviour tests in `test/cases`: the oracle's
+known answers, the input contract, every refusal, a cross-check against a
+separately written `pscl` call, and simulation recovery. R and `pscl` are needed.
 
 == Licence
 
