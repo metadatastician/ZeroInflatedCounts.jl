@@ -136,7 +136,7 @@ jobs:
         # The [compat] floor IS tested — an untested floor is an unproven
         # floor (measured estate gap: Axiology-class repos declare julia 1.9
         # but test 1.10/1.11 only).
-        julia: ["1.9", "1"]
+        julia: ["1.9", "1.10", "1"]
         os: [ubuntu-24.04]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
