@@ -92,7 +92,8 @@ end
                 ("converged", false, "non-convergence"),
                 ("count_se", NaN, "standard error"),
                 ("zero_se", Inf, "standard error"),
-                ("count_se", missing, "standard error"),
+                # R's own NA: RCall cannot interpolate a bare Julia `missing`.
+                ("count_se", R"NA_real_", "standard error"),
             )
             for (field, value, reason) in cases
                 response = R"modifyList($base_response, setNames(list($value), $field))"

@@ -30,6 +30,11 @@ https://semver.org/spec/v2.0.0.html[Semantic Versioning].
   zero-truncated sampler never terminated); two zero-weight-floor assertions
   were inverted against the specification; the hurdle 4-sample refusal used
   rows from one group only; the ZINB θ recovery check now uses the median.
+* Test suite: the missing-standard-error fixture passes R's `NA_real_`. A bare
+  Julia `missing` cannot be interpolated through RCall, so two testsets aborted
+  before their remaining assertions ran.
+* `README.adoc` no longer says that nothing is implemented, and has an example
+  that runs.
 * CI: R and `pscl` are installed for the JET and test jobs (RCall is a hard
   dependency); the format check runs; the PR #7 probe workflow and `probe/`
   directory are removed.
