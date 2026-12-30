@@ -57,7 +57,7 @@ workflows:
     '.github/workflows/labels.yml': []
     '.github/workflows/lock-sync-gate.yml': []
     '.github/workflows/main-estate-audit.yml':
-        - 'hyperpolymath/cicd-suite@55556cf5ba71ba744695861503c13148d3915a5d'
+        - 'hyperpolymath/proven-cicd-and-workflows@ccc291461f2a0eecc96112c186a6bcab8720341e'
     '.github/workflows/mirror.yml':
         - 'metadatastician/standards@60382738566ffbb7d6bf364b12f4f583e12af750'
     '.github/workflows/ossf-best-practices.yml':
@@ -205,19 +205,6 @@ dependencies:
         commit: 'sha1-d04055f4a26c4a0a5fa4f5149d40f0c42aeac274'
         owner_id: 6759885
         repo_id: 1284026967
-    'hyperpolymath/cicd-suite@0da816c05ae7486671d863e07935f93981c0c2d5':
-        ref: 'main'
-        commit: 'sha1-0da816c05ae7486671d863e07935f93981c0c2d5'
-        owner_id: 6759885
-        repo_id: 1326697643
-    'hyperpolymath/cicd-suite@55556cf5ba71ba744695861503c13148d3915a5d':
-        ref: '55556cf5ba71ba744695861503c13148d3915a5d'
-        commit: 'sha1-55556cf5ba71ba744695861503c13148d3915a5d'
-        owner_id: 6759885
-        repo_id: 1326697643
-        uses:
-            - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-            - 'hyperpolymath/cicd-suite@0da816c05ae7486671d863e07935f93981c0c2d5'
     'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf':
         ref: 'main'
         commit: 'sha1-f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
@@ -228,6 +215,13 @@ dependencies:
         commit: 'sha1-2155aa26a21758f2ba119f61bc7e0e1981c106fb'
         owner_id: 6759885
         repo_id: 1275650185
+    'hyperpolymath/proven-cicd-and-workflows@ccc291461f2a0eecc96112c186a6bcab8720341e':
+        ref: 'ccc291461f2a0eecc96112c186a6bcab8720341e'
+        commit: 'sha1-ccc291461f2a0eecc96112c186a6bcab8720341e'
+        owner_id: 6759885
+        repo_id: 1326697643
+        uses:
+            - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413':
         ref: 'v0.5.1'
         commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
