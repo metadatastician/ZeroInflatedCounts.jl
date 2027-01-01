@@ -12,7 +12,7 @@ workflows:
         - 'github/codeql-action@b96794f015dfd88f77b49b1c93e0fa7110f94c63'
     '.github/workflows/deed-validate.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
+        - 'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f'
     '.github/workflows/dependabot-automerge.yml':
         - 'dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
     '.github/workflows/docker-build.yml':
@@ -20,7 +20,7 @@ workflows:
     '.github/workflows/dogfood-gate.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124'
-        - 'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
+        - 'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f'
         - 'hyperpolymath/k9-ecosystem@2155aa26a21758f2ba119f61bc7e0e1981c106fb'
     '.github/workflows/dogfood-summary.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -78,7 +78,7 @@ workflows:
         - 'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8'
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        - 'softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3'
+        - 'softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5'
     '.github/workflows/rsr-compliance-canary.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/runtime-policy.yml':
@@ -218,9 +218,9 @@ dependencies:
         uses:
             - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
             - 'hyperpolymath/cicd-suite@0da816c05ae7486671d863e07935f93981c0c2d5'
-    'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf':
+    'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f':
         ref: 'main'
-        commit: 'sha1-f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
+        commit: 'sha1-be028e3c7893c4681b74ca253e4054b9766aad1f'
         owner_id: 6759885
         repo_id: 1275649586
     'hyperpolymath/k9-ecosystem@2155aa26a21758f2ba119f61bc7e0e1981c106fb':
@@ -285,9 +285,9 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3':
-        ref: 'v3.1.0'
-        commit: 'sha1-b8fc24e13ab96efed5a0dd7ec0e96411a26065e3'
+    'softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5':
+        ref: 'v3.1.1'
+        commit: 'sha1-4b16ca36ffa01f3b44351ceb81325d21f48602d5'
         owner_id: 2242
         repo_id: 204253808
     'sonarsource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079':
